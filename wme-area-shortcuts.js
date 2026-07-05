@@ -1,6 +1,5 @@
 // ==UserScript==
 // @name         WME Atalhos de Área (Lago, Rio, Posto)
-// @namespace    https://greasyfork.org/users/seu_usuario
 // @version      4.0
 // @description  Cria rapidamente Áreas de Mar/Lago, Rio/Córrego e Postos de Combustível usando o WME SDK.
 // @author       Você
